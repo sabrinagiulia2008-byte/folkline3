@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/folkline3/static/css/main.36245895.css",
+    "main.js": "/folkline3/static/js/main.0f78fcb4.js",
+    "index.html": "/folkline3/index.html",
+    "main.36245895.css.map": "/folkline3/static/css/main.36245895.css.map",
+    "main.0f78fcb4.js.map": "/folkline3/static/js/main.0f78fcb4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.36245895.css",
+    "static/js/main.0f78fcb4.js"
+  ]
+}
